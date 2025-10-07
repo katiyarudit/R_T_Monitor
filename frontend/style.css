@@ -1,0 +1,165 @@
+/* Modern Dark Theme Variables */
+:root {
+    --primary-green: #2cc012;
+    --secondary-green: #03ca66;
+    --dark-bg: #000000;
+    --darker-bg: #15152b;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --gradient-primary: linear-gradient(120deg, var(--primary-green), var(--secondary-green));
+    --gradient-secondary: linear-gradient(120deg, var(--secondary-green), var(--primary-green));
+    --gradient-background: linear-gradient(135deg, rgba(0, 0, 0, 0.85) 0%, rgba(21, 21, 43, 0.95) 100%);
+    --shadow-primary: 0 0 20px rgba(57, 255, 20, 0.2);
+    --shadow-secondary: 0 0 20px rgba(0, 255, 127, 0.2);
+    --font-primary: 'Poppins', sans-serif;
+    --font-secondary: 'Montserrat', sans-serif;
+}
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* Main App Background */
+.stApp {
+    font-family: var(--font-primary) !important;
+    backdrop-filter: blur(20px) !important;
+    min-height: 100vh;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(15px) !important;
+}
+
+.stSidebar [data-testid="stMarkdown"] {
+    color: white !important;
+    font-family: var(--font-primary) !important;
+}
+
+/* Metric Cards */
+[data-testid="stMetric"] {
+    background: var(--card-bg) !important;
+    border-radius: 15px !important;
+    padding: 1rem !important;
+    border: 1px solid rgba(57, 255, 20, 0.2) !important;
+    backdrop-filter: blur(10px) !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--shadow-primary) !important;
+    background: rgba(57, 255, 20, 0.04) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 500 !important;
+    font-family: var(--font-primary) !important;
+}
+
+/* Charts */
+.js-plotly-plot {
+    background: var(--card-bg) !important;
+    border-radius: 15px !important;
+    backdrop-filter: blur(10px) !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Metric Styles */
+.stMetric {
+    /* background-color: #ffffff; */
+    border-radius: 0.5rem;
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(139, 139, 139, 0.377);
+    margin-bottom: 1rem;
+}
+
+/* Button Styles */
+.stButton>button {
+    background: var(--gradient-primary) !important;
+    border: none !important;
+    padding: 0.5rem 1rem !important;
+    border-radius: 0.3rem !important;
+    transition: all 0.3s ease !important;
+    backdrop-filter: blur(5px) !important;
+    color: white !important;
+    font-family: var(--font-primary) !important;
+}
+
+.stButton>button:hover {
+    background: linear-gradient(120deg, 
+        rgba(57, 255, 20, 0.9), 
+        rgba(0, 255, 127, 0.977)
+    ) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Table Styles */
+.stDataFrame {
+    background: var(--card-bg) !important;
+    border-radius: 0.5rem !important;
+    border: 1px solid rgba(57, 255, 20, 0.575) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Divider Styles */
+.stDivider {
+    margin: 2rem 0;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Warning Message Styles */
+.stWarning {
+    background: rgba(255, 243, 205, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px) !important;
+    color: var(--primary-green) !important;
+}
+
+/* Success Message Styles */
+.stSuccess {
+    background: rgba(57, 255, 20, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px) !important;
+    color: var(--primary-green) !important;
+}
+
+/* Error Message Styles */
+.stError {
+    background: rgba(248, 215, 218, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(10px) !important;
+    color: var(--primary-green) !important;
+}
+
+/* Animations */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px rgba(57, 255, 20, 0.2); }
+    50% { box-shadow: 0 0 20px rgba(57, 255, 20, 0.4); }
+    100% { box-shadow: 0 0 5px rgba(57, 255, 20, 0.2); }
+}
+
+.glow-effect {
+    animation: glow 2s infinite;
+}
+
+/* Custom Text Styles */
+.gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-family: var(--font-primary);
+}
+
+.gradient-text-secondary {
+    background: var(--gradient-secondary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-family: var(--font-secondary);
+}
